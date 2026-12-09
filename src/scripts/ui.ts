@@ -1,7 +1,7 @@
 // Меню, макет надписи, форма заявки, закреплённая шапка, нижняя панель телефона.
 const $ = <T extends Element>(s: string, r: ParentNode = document) => r.querySelector<T>(s);
 const $$ = <T extends Element>(s: string, r: ParentNode = document) => [...r.querySelectorAll<T>(s)];
-const TEL = '+7 (911) 576-68-14';
+const TEL = '+7 (951) 890-88-33';
 
 const menu = $<HTMLDialogElement>('[data-menu]');
 const burger = $<HTMLButtonElement>('[data-burger]');
@@ -48,7 +48,7 @@ if (form) {
       return;
     }
     // Черновик: данные никуда не уходят. На боевом сайте здесь POST на PHP-обработчик на хостинге в РФ (см. ../../STACK-RU.md).
-    msg.innerHTML = `Это черновик сайта, заявка пока никуда не отправляется. Позвоните: <a href="tel:+79115766814">${TEL}</a>, каждый день с 9 до 17.`;
+    msg.innerHTML = `Это черновик сайта, заявка пока никуда не отправляется. Позвоните: <a href="tel:+79518908833">${TEL}</a>: пн–пт с 9 до 17, сб–вс с 9 до 15.`;
   });
 }
 
